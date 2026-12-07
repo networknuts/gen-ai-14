@@ -18,6 +18,9 @@ f.close()
 
 # CREATE TOOL - GET WEATHER
 def get_weather(zipcode):
+    """
+    this is a tool which allows me to get the weather of any location.
+    """
     country_code = "in"
     openweathermap_api_key = os.getenv("OPENWEATHERMAP_API_KEY")
     url = f"https://api.openweathermap.org/data/2.5/weather?zip={zipcode},{country_code}&appid={openweathermap_api_key}"
