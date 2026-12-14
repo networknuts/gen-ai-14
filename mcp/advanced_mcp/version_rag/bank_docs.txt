@@ -1,0 +1,18 @@
+FICTIONAL BANK POLICIES — FOR CLASSROOM USE ONLY
+
+Minimum balance: Savings accounts need INR 10,000. Current accounts need INR 50,000.
+Compare the current account balance, not a monthly average. A balance equal to the
+minimum is sufficient. The top-up is the shortfall, or zero if the balance is enough.
+No minimum-balance fee is defined in this demo.
+
+Lost or stolen cards: Ask the bank to block the card to prevent future card use.
+Blocking does not reverse past transactions. The assistant needs the card ID and
+an explicit request before blocking. Asking for advice does not authorize blocking.
+
+Replacement cards: A replacement debit card costs INR 150 and arrives in 5 working
+days. Contact the demo bank support desk to order it. The assistant cannot order
+replacement cards. Blocking a card does not automatically order a replacement.
+
+Transaction disputes: Report an unrecognized transaction within 30 days of its date.
+Give support the account ID, transaction ID, date, and amount. The assistant can list
+transactions but cannot file disputes or issue refunds. Refunds are not guaranteed.

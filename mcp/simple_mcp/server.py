@@ -24,4 +24,15 @@ def get_balance(account_id: str):
     """
     return call_banking_api("GET",f"/accounts/{account_id}/balance")
 
+# MCP TOOL 2 - GET TRANSACTIONS
+@mcp.tool()
+def get_transactions(account_id: str, limit: int = 5):
+    """
+    Get recent transactions, newest first.
+    Limit: 1-20, negative amounts are debits.
+    """
+    return call_banking_api(
+        "GET", f"/accounts/{account_id}/transactions", params={"limit": limit}
+    )
+
 mcp.run(transport="streamable-http",json_response=True,port=8082)

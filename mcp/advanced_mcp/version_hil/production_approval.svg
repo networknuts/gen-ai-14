@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1570" viewBox="0 0 1800 1570">
+<rect width="100%" height="100%" fill="#F5F8FC"/>
+<rect x="40" y="32" width="94" height="67" rx="14" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<text x="87" y="75.0" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="white">PROD</text>
+<text x="156" y="66.0" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" text-anchor="start" fill="#0C2948">ADMIN APPROVAL THAT CAN WAIT DAYS</text>
+<text x="156" y="103.8" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#536A80">Save the request, wait for a decision, then resume the approved work with a fresh worker.</text>
+<rect x="40" y="150" width="1340" height="390" rx="16" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="40" y="150" width="1340" height="48" rx="16" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<rect x="40" y="174" width="1340" height="24" rx="0" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<text x="64" y="181.4" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="white">1   REQUEST  ·  persist the work before asking for approval</text>
+<rect x="64" y="217" width="302" height="276" rx="12" fill="#EFF9F9" stroke="#147F87" stroke-width="1.2"/>
+<rect x="80" y="231" width="88" height="25" rx="7" fill="#147F87" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 1</text>
+<ellipse cx="210.0" cy="288.0" rx="16.0" ry="16.0" fill="white" stroke="#147F87" stroke-width="2.5"/>
+<rect x="180.0" y="312" width="62" height="37" rx="15" fill="#147F87" stroke="none" stroke-width="1.5"/>
+<ellipse cx="246.0" cy="284.0" rx="14.0" ry="14.0" fill="white" stroke="#147F87" stroke-width="2"/>
+<text x="246.0" y="291.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#147F87">?</text>
+<text x="215.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">USER REQUESTS ACTION</text>
+<text x="215.0" y="415.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">User asks the banking agent to</text>
+<text x="215.0" y="440.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">perform an action.</text>
+<polyline points="372,357 387,357" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="387,357 378.4747547794049,362.2268722893066 378.4747547794049,351.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="394" y="217" width="302" height="276" rx="12" fill="#F7F3FE" stroke="#7450B6" stroke-width="1.2"/>
+<rect x="410" y="231" width="88" height="25" rx="7" fill="#7450B6" stroke="none" stroke-width="1.5"/>
+<text x="454.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 2</text>
+<rect x="511.0" y="287" width="68" height="49" rx="13" fill="white" stroke="#7450B6" stroke-width="2.5"/>
+<polyline points="545.0,287 545.0,277" fill="none" stroke="#7450B6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="545.0" cy="274.0" rx="4.0" ry="4.0" fill="#7450B6" stroke="#7450B6" stroke-width="2.5"/>
+<ellipse cx="530.5" cy="306.5" rx="4.5" ry="4.5" fill="#7450B6" stroke="#7450B6" stroke-width="2.5"/>
+<ellipse cx="559.5" cy="306.5" rx="4.5" ry="4.5" fill="#7450B6" stroke="#7450B6" stroke-width="2.5"/>
+<polyline points="530.0,322 560.0,322" fill="none" stroke="#7450B6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="504.0,304 504.0,321" fill="none" stroke="#7450B6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="586.0,304 586.0,321" fill="none" stroke="#7450B6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="545.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">AGENT PROPOSES</text>
+<text x="545.0" y="415.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Define the exact action. Server</text>
+<text x="545.0" y="440.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">policy requires admin approval.</text>
+<polyline points="702,357 717,357" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="717,357 708.474754779405,362.2268722893066 708.474754779405,351.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="724" y="217" width="302" height="276" rx="12" fill="#F1F7FE" stroke="#2467B8" stroke-width="1.2"/>
+<rect x="740" y="231" width="88" height="25" rx="7" fill="#2467B8" stroke="none" stroke-width="1.5"/>
+<text x="784.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 3</text>
+<rect x="849.0" y="273" width="54" height="76" rx="5" fill="white" stroke="#2467B8" stroke-width="2.5"/>
+<ellipse cx="877.5" cy="301.5" rx="12.5" ry="12.5" fill="white" stroke="#2467B8" stroke-width="2.5"/>
+<polyline points="878.0,292 878.0,303 885.0,307" fill="none" stroke="#2467B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="858.0,330 869.0,339 893.0,320" fill="none" stroke="#2467B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="875.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">SAVE AS PENDING</text>
+<text x="875.0" y="415.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Store request ID, arguments,</text>
+<text x="875.0" y="440.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">expiry and workflow checkpoint.</text>
+<polyline points="1032,357 1047,357" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1047,357 1038.474754779405,362.2268722893066 1038.474754779405,351.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="1054" y="217" width="302" height="276" rx="12" fill="#FFF7EC" stroke="#C76A10" stroke-width="1.2"/>
+<rect x="1070" y="231" width="88" height="25" rx="7" fill="#C76A10" stroke="none" stroke-width="1.5"/>
+<text x="1114.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 4</text>
+<rect x="1164.0" y="279" width="81" height="52" rx="10" fill="white" stroke="#C76A10" stroke-width="2.5"/>
+<polygon points="1179.0,330 1179.0,346 1196.0,330" fill="white" stroke="#C76A10" stroke-width="2"/>
+<polyline points="1178.0,294 1227.0,294" fill="none" stroke="#C76A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1178.0,306 1227.0,306" fill="none" stroke="#C76A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1178.0,318 1213.0,318" fill="none" stroke="#C76A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1238.0" cy="279.0" rx="10.0" ry="10.0" fill="#C76A10" stroke="#C76A10" stroke-width="2.5"/>
+<text x="1238.0" y="284.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">!</text>
+<text x="1205.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">NOTIFY THE ADMIN</text>
+<text x="1205.0" y="415.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">A durable event sends the</text>
+<text x="1205.0" y="440.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">request to the banking admin.</text>
+<text x="65" y="522.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Return “Awaiting approval” and a request ID to the user. The user can leave.</text>
+<rect x="40" y="566" width="1340" height="390" rx="16" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="40" y="566" width="1340" height="48" rx="16" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<rect x="40" y="590" width="1340" height="24" rx="0" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<text x="64" y="597.4" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="white">2   WAIT &amp; DECIDE  ·  hours or days can pass safely</text>
+<rect x="64" y="633" width="302" height="276" rx="12" fill="#FFF7EC" stroke="#C76A10" stroke-width="1.2"/>
+<rect x="80" y="647" width="88" height="25" rx="7" fill="#C76A10" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="664.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 1</text>
+<ellipse cx="215.0" cy="728.0" rx="38.0" ry="38.0" fill="white" stroke="#C76A10" stroke-width="2.5"/>
+<polyline points="215.0,703 215.0,728 234.0,740" fill="none" stroke="#C76A10" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="244.0,728.0 248.0,728.0" fill="none" stroke="#C76A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="215.0,757.0 215.0,761.0" fill="none" stroke="#C76A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="186.0,728.0 182.0,728.0" fill="none" stroke="#C76A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="215.0,699.0 215.0,695.0" fill="none" stroke="#C76A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="215.0" y="797.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">WAIT AS SAVED DATA</text>
+<text x="215.0" y="831.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Pending state stays in the</text>
+<text x="215.0" y="856.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">database. No agent process</text>
+<text x="215.0" y="881.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">must stay alive.</text>
+<polyline points="372,773 387,773" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="387,773 378.4747547794049,778.2268722893066 378.4747547794049,767.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="394" y="633" width="302" height="276" rx="12" fill="#F1F7FE" stroke="#2467B8" stroke-width="1.2"/>
+<rect x="410" y="647" width="88" height="25" rx="7" fill="#2467B8" stroke="none" stroke-width="1.5"/>
+<text x="454.0" y="664.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 2</text>
+<ellipse cx="540.0" cy="704.0" rx="16.0" ry="16.0" fill="white" stroke="#2467B8" stroke-width="2.5"/>
+<rect x="510.0" y="728" width="62" height="37" rx="15" fill="#2467B8" stroke="none" stroke-width="1.5"/>
+<polygon points="564.0,719 583.0,725 580.0,747 564.0,761 550.0,747 547.0,725" fill="white" stroke="#2467B8" stroke-width="2"/>
+<polyline points="555.0,737 563.0,745 576.0,731" fill="none" stroke="#2467B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="545.0" y="797.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">ADMIN REVIEWS</text>
+<text x="545.0" y="831.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Use an authenticated portal to</text>
+<text x="545.0" y="856.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">inspect the exact proposed</text>
+<text x="545.0" y="881.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">action.</text>
+<polyline points="702,773 717,773" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="717,773 708.474754779405,778.2268722893066 708.474754779405,767.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="724" y="633" width="302" height="276" rx="12" fill="#F1FAF4" stroke="#25844D" stroke-width="1.2"/>
+<rect x="740" y="647" width="88" height="25" rx="7" fill="#25844D" stroke="none" stroke-width="1.5"/>
+<text x="784.0" y="664.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 3</text>
+<ellipse cx="875.0" cy="728.0" rx="37.0" ry="37.0" fill="white" stroke="#25844D" stroke-width="2.5"/>
+<polyline points="854.0,727 869.0,743 897.0,714" fill="none" stroke="#25844D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="875.0" y="797.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">VALIDATE THE DECISION</text>
+<text x="875.0" y="831.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Check admin authority, request</text>
+<text x="875.0" y="856.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">version, status and expiry.</text>
+<polyline points="1032,773 1047,773" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1047,773 1038.474754779405,778.2268722893066 1038.474754779405,767.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="1054" y="633" width="302" height="276" rx="12" fill="#F7F3FE" stroke="#7450B6" stroke-width="1.2"/>
+<rect x="1070" y="647" width="88" height="25" rx="7" fill="#7450B6" stroke="none" stroke-width="1.5"/>
+<text x="1114.0" y="664.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 4</text>
+<rect x="1179.0" y="689" width="54" height="76" rx="5" fill="white" stroke="#7450B6" stroke-width="2.5"/>
+<ellipse cx="1207.5" cy="717.5" rx="12.5" ry="12.5" fill="white" stroke="#7450B6" stroke-width="2.5"/>
+<polyline points="1208.0,708 1208.0,719 1215.0,723" fill="none" stroke="#7450B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1188.0,746 1199.0,755 1223.0,736" fill="none" stroke="#7450B6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1205.0" y="797.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">PERSIST THE OUTCOME</text>
+<text x="1205.0" y="831.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Approve: save decision + job</text>
+<text x="1205.0" y="856.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">event together. Reject or expire:</text>
+<text x="1205.0" y="881.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">no job.</text>
+<text x="65" y="938.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Approved → continue to phase 3. Rejected or expired → notify the user and stop.</text>
+<rect x="40" y="982" width="1340" height="390" rx="16" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="40" y="982" width="1340" height="48" rx="16" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<rect x="40" y="1006" width="1340" height="24" rx="0" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<text x="64" y="1013.4" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="white">3   APPROVED REQUESTS ONLY  ·  resume &amp; complete with a new worker</text>
+<rect x="64" y="1049" width="302" height="276" rx="12" fill="#FFF7EC" stroke="#C76A10" stroke-width="1.2"/>
+<rect x="80" y="1063" width="88" height="25" rx="7" fill="#C76A10" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="1080.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 1</text>
+<rect x="191.0" y="1104" width="62" height="48" rx="6" fill="white" stroke="#C76A10" stroke-width="2.5"/>
+<polyline points="203.0,1119 240.0,1119" fill="none" stroke="#C76A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="184.0" y="1113" width="62" height="48" rx="6" fill="white" stroke="#C76A10" stroke-width="2.5"/>
+<polyline points="196.0,1128 233.0,1128" fill="none" stroke="#C76A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="177.0" y="1122" width="62" height="48" rx="6" fill="white" stroke="#C76A10" stroke-width="2.5"/>
+<polyline points="189.0,1137 226.0,1137" fill="none" stroke="#C76A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="195.0,1184 236.0,1184" fill="none" stroke="#C76A10" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="236.0,1178 247.0,1184 236.0,1190" fill="#C76A10" stroke="none" stroke-width="2"/>
+<text x="215.0" y="1213.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">QUEUE THE JOB</text>
+<text x="215.0" y="1247.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">A durable dispatcher delivers the</text>
+<text x="215.0" y="1272.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">approved job to the work queue.</text>
+<polyline points="372,1189 387,1189" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="387,1189 378.4747547794049,1194.2268722893066 378.4747547794049,1183.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="394" y="1049" width="302" height="276" rx="12" fill="#F1F7FE" stroke="#2467B8" stroke-width="1.2"/>
+<rect x="410" y="1063" width="88" height="25" rx="7" fill="#2467B8" stroke="none" stroke-width="1.5"/>
+<text x="454.0" y="1080.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 2</text>
+<rect x="509.0" y="1105" width="72" height="22" rx="5" fill="white" stroke="#2467B8" stroke-width="2.5"/>
+<ellipse cx="520.5" cy="1115.5" rx="3.5" ry="3.5" fill="#2467B8" stroke="#2467B8" stroke-width="2.5"/>
+<polyline points="535.0,1116 568.0,1116" fill="none" stroke="#2467B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="509.0" y="1133" width="72" height="22" rx="5" fill="white" stroke="#2467B8" stroke-width="2.5"/>
+<ellipse cx="520.5" cy="1143.5" rx="3.5" ry="3.5" fill="#2467B8" stroke="#2467B8" stroke-width="2.5"/>
+<polyline points="535.0,1144 568.0,1144" fill="none" stroke="#2467B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="509.0" y="1161" width="72" height="22" rx="5" fill="white" stroke="#2467B8" stroke-width="2.5"/>
+<ellipse cx="520.5" cy="1171.5" rx="3.5" ry="3.5" fill="#2467B8" stroke="#2467B8" stroke-width="2.5"/>
+<polyline points="535.0,1172 568.0,1172" fill="none" stroke="#2467B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="545.0" y="1213.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">WORKER LOADS STATE</text>
+<text x="545.0" y="1247.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Reload the checkpoint. Recheck</text>
+<text x="545.0" y="1272.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">approval and current conditions.</text>
+<polyline points="702,1189 717,1189" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="717,1189 708.474754779405,1194.2268722893066 708.474754779405,1183.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="724" y="1049" width="302" height="276" rx="12" fill="#F1FAF4" stroke="#25844D" stroke-width="1.2"/>
+<rect x="740" y="1063" width="88" height="25" rx="7" fill="#25844D" stroke="none" stroke-width="1.5"/>
+<text x="784.0" y="1080.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 3</text>
+<polygon points="837.0,1124 875.0,1104 913.0,1124" fill="white" stroke="#25844D" stroke-width="2"/>
+<rect x="848.0" y="1132" width="9" height="36" rx="1" fill="white" stroke="#25844D" stroke-width="2.5"/>
+<rect x="871.0" y="1132" width="9" height="36" rx="1" fill="white" stroke="#25844D" stroke-width="2.5"/>
+<rect x="894.0" y="1132" width="9" height="36" rx="1" fill="white" stroke="#25844D" stroke-width="2.5"/>
+<rect x="839.0" y="1174" width="73" height="9" rx="1" fill="white" stroke="#25844D" stroke-width="2.5"/>
+<text x="875.0" y="1213.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">EXECUTE BANK ACTION</text>
+<text x="875.0" y="1247.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Open a fresh MCP/API</text>
+<text x="875.0" y="1272.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">connection. Use the same</text>
+<text x="875.0" y="1297.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">request ID on retries.</text>
+<polyline points="1032,1189 1047,1189" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1047,1189 1038.474754779405,1194.2268722893066 1038.474754779405,1183.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="1054" y="1049" width="302" height="276" rx="12" fill="#F7F3FE" stroke="#7450B6" stroke-width="1.2"/>
+<rect x="1070" y="1063" width="88" height="25" rx="7" fill="#7450B6" stroke="none" stroke-width="1.5"/>
+<text x="1114.0" y="1080.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 4</text>
+<rect x="1164.0" y="1111" width="81" height="52" rx="10" fill="white" stroke="#7450B6" stroke-width="2.5"/>
+<polygon points="1179.0,1162 1179.0,1178 1196.0,1162" fill="white" stroke="#7450B6" stroke-width="2"/>
+<polyline points="1178.0,1126 1227.0,1126" fill="none" stroke="#7450B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1178.0,1138 1227.0,1138" fill="none" stroke="#7450B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1178.0,1150 1213.0,1150" fill="none" stroke="#7450B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1205.0" y="1213.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">SAVE &amp; NOTIFY</text>
+<text x="1205.0" y="1247.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Persist the result. Tell the user</text>
+<text x="1205.0" y="1272.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">when the job completes or fails.</text>
+<text x="65" y="1354.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">If approval is no longer valid, do not execute. Changed action details require fresh approval.</text>
+<rect x="1416" y="150" width="344" height="450" rx="14" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="1416" y="150" width="7" height="450" rx="3" fill="#2467B8" stroke="none" stroke-width="1.5"/>
+<text x="1440" y="188.2" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#2467B8">WHAT SURVIVES THE WAIT?</text>
+<text x="1440" y="230.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">A durable record</text>
+<text x="1440" y="258.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Exact action + arguments</text>
+<text x="1440" y="283.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Requester + request ID</text>
+<text x="1440" y="308.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Checkpoint + expiry</text>
+<text x="1440" y="333.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Status + audit history</text>
+<text x="1440" y="374.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">The user can check status</text>
+<text x="1440" y="402.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Pending, approved, completed,</text>
+<text x="1440" y="427.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">rejected, expired or failed.</text>
+<rect x="1416" y="626" width="344" height="390" rx="14" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="1416" y="626" width="7" height="390" rx="3" fill="#C76A10" stroke="none" stroke-width="1.5"/>
+<text x="1440" y="664.2" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#C76A10">NOT REQUIRED TO STAY OPEN</text>
+<text x="1440" y="706.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">No long-running chat</text>
+<text x="1440" y="734.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">The user can close the app.</text>
+<text x="1440" y="775.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">No waiting AI process</text>
+<text x="1440" y="803.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">A new worker resumes later.</text>
+<text x="1440" y="844.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">No open MCP connection</text>
+<text x="1440" y="872.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Reconnect when executing.</text>
+<rect x="1416" y="1042" width="344" height="330" rx="14" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="1416" y="1042" width="7" height="330" rx="3" fill="#25844D" stroke="none" stroke-width="1.5"/>
+<text x="1440" y="1080.2" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#25844D">RETRY WITHOUT DUPLICATES</text>
+<text x="1440" y="1122.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">Same request ID</text>
+<text x="1440" y="1150.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Banking service deduplicates retries</text>
+<text x="1440" y="1175.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">to prevent repeat effects.</text>
+<text x="1440" y="1216.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">Retryable error</text>
+<text x="1440" y="1244.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Save state and requeue; permanent</text>
+<text x="1440" y="1269.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">failures are recorded.</text>
+<rect x="40" y="1398" width="1340" height="91" rx="12" fill="#F1F7FE" stroke="#2467B8" stroke-width="1.2"/>
+<text x="63" y="1427.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#2467B8">THE KEY IDEA</text>
+<text x="63" y="1458.8" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#172F49">The workflow waits as data. Admin approval schedules a new worker to resume it.</text>
+<text x="40" y="1549.2" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#536A80">MCP BANKING LAB  /  PRODUCTION CONCEPT · NOT IMPLEMENTED IN THE TERMINAL DEMO</text>
+<text x="1760" y="1549.2" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="end" fill="#536A80">Fictional classroom data · diagrams match the examples</text>
+</svg>

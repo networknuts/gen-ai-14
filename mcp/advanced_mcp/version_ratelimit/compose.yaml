@@ -1,0 +1,19 @@
+services:
+  db:
+    image: docker.io/library/postgres:18
+    environment:
+      POSTGRES_USER: banking
+      POSTGRES_PASSWORD: banking_demo
+      POSTGRES_DB: banking
+    volumes:
+      - banking_data:/var/lib/postgresql
+      - ./init.sql:/docker-entrypoint-initdb.d/01-banking.sql
+    ports:
+      - "5432:5432"
+  qdrant:
+    image: docker.io/qdrant/qdrant:latest
+    ports:
+      - "6333:6333"
+
+volumes:
+  banking_data:

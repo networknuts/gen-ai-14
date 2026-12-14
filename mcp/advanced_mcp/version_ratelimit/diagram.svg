@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1160" viewBox="0 0 1800 1160">
+<rect width="100%" height="100%" fill="#F5F8FC"/>
+<rect x="40" y="32" width="94" height="67" rx="14" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<text x="87" y="75.0" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="white">03</text>
+<text x="156" y="66.0" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" text-anchor="start" fill="#0C2948">RATE LIMIT EVERY TOOL CALL</text>
+<text x="156" y="103.8" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#536A80">Keep the RAG example. Add a shared server budget before any tool body runs.</text>
+<rect x="40" y="150" width="1340" height="390" rx="16" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="40" y="150" width="1340" height="48" rx="16" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<rect x="40" y="174" width="1340" height="24" rx="0" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<text x="64" y="181.4" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="white">1   CHECK THE CALL  ·  the server enforces the limit</text>
+<rect x="64" y="217" width="302" height="276" rx="12" fill="#F7F3FE" stroke="#7450B6" stroke-width="1.2"/>
+<rect x="80" y="231" width="88" height="25" rx="7" fill="#7450B6" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 1</text>
+<rect x="181.0" y="287" width="68" height="49" rx="13" fill="white" stroke="#7450B6" stroke-width="2.5"/>
+<polyline points="215.0,287 215.0,277" fill="none" stroke="#7450B6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="215.0" cy="274.0" rx="4.0" ry="4.0" fill="#7450B6" stroke="#7450B6" stroke-width="2.5"/>
+<ellipse cx="200.5" cy="306.5" rx="4.5" ry="4.5" fill="#7450B6" stroke="#7450B6" stroke-width="2.5"/>
+<ellipse cx="229.5" cy="306.5" rx="4.5" ry="4.5" fill="#7450B6" stroke="#7450B6" stroke-width="2.5"/>
+<polyline points="200.0,322 230.0,322" fill="none" stroke="#7450B6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="174.0,304 174.0,321" fill="none" stroke="#7450B6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="256.0,304 256.0,321" fill="none" stroke="#7450B6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="215.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">MODEL SELECTS TOOL</text>
+<text x="215.0" y="415.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Choose a banking tool or</text>
+<text x="215.0" y="440.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">search_bank_docs.</text>
+<polyline points="372,357 387,357" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="387,357 378.4747547794049,362.2268722893066 378.4747547794049,351.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="394" y="217" width="302" height="276" rx="12" fill="#F1F7FE" stroke="#2467B8" stroke-width="1.2"/>
+<rect x="410" y="231" width="88" height="25" rx="7" fill="#2467B8" stroke="none" stroke-width="1.5"/>
+<text x="454.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 2</text>
+<rect x="508.0" y="276" width="74" height="53" rx="5" fill="white" stroke="#2467B8" stroke-width="2.5"/>
+<polyline points="545.0,329 545.0,342 526.0,342 565.0,342" fill="none" stroke="#2467B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="524.0,295 517.0,302 524.0,309" fill="none" stroke="#2467B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="565.0,295 572.0,302 565.0,309" fill="none" stroke="#2467B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="552.0,292 542.0,313" fill="none" stroke="#2467B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="545.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">CLIENT CALLS MCP</text>
+<text x="545.0" y="415.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Send the selected tool and its</text>
+<text x="545.0" y="440.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">arguments to the server.</text>
+<polyline points="702,357 717,357" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="717,357 708.474754779405,362.2268722893066 708.474754779405,351.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="724" y="217" width="302" height="276" rx="12" fill="#FFF7EC" stroke="#C76A10" stroke-width="1.2"/>
+<rect x="740" y="231" width="88" height="25" rx="7" fill="#C76A10" stroke="none" stroke-width="1.5"/>
+<text x="784.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 3</text>
+<ellipse cx="875.0" cy="312.0" rx="38.0" ry="38.0" fill="white" stroke="#C76A10" stroke-width="2.5"/>
+<polyline points="875.0,287 875.0,312 894.0,324" fill="none" stroke="#C76A10" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="904.0,312.0 908.0,312.0" fill="none" stroke="#C76A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="875.0,341.0 875.0,345.0" fill="none" stroke="#C76A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="846.0,312.0 842.0,312.0" fill="none" stroke="#C76A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="875.0,283.0 875.0,279.0" fill="none" stroke="#C76A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="875.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">REMOVE OLD CALLS</text>
+<text x="875.0" y="415.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Discard timestamps 60 seconds</text>
+<text x="875.0" y="440.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">old or older.</text>
+<polyline points="1032,357 1047,357" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1047,357 1038.474754779405,362.2268722893066 1038.474754779405,351.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="1054" y="217" width="302" height="276" rx="12" fill="#EFF9F9" stroke="#147F87" stroke-width="1.2"/>
+<rect x="1070" y="231" width="88" height="25" rx="7" fill="#147F87" stroke="none" stroke-width="1.5"/>
+<text x="1114.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 4</text>
+<rect x="1171.0" y="279" width="68" height="69" rx="8" fill="white" stroke="#147F87" stroke-width="2.5"/>
+<polyline points="1184.0,289 1184.0,337" fill="none" stroke="#147F87" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1204.0,289 1204.0,337" fill="none" stroke="#147F87" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1224.0,289 1224.0,337" fill="none" stroke="#147F87" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1173.0,312 1237.0,312" fill="none" stroke="#147F87" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1205.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">CHECK THE BUDGET</text>
+<text x="1205.0" y="415.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Count admitted calls still inside</text>
+<text x="1205.0" y="440.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">the rolling window.</text>
+<text x="65" y="522.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">One timestamp list is shared across all four tools and all clients of this server process.</text>
+<rect x="40" y="566" width="1340" height="390" rx="16" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="40" y="566" width="1340" height="48" rx="16" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<rect x="40" y="590" width="1340" height="24" rx="0" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<text x="64" y="597.4" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="white">2   ALLOW OR BLOCK  ·  only admitted calls reach the tool</text>
+<rect x="64" y="633" width="630" height="276" rx="12" fill="#F1FAF4" stroke="#25844D" stroke-width="1.2"/>
+<text x="86" y="668.6" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#25844D">ALLOW · FEWER THAN 5 CALLS</text>
+<ellipse cx="165.0" cy="740.0" rx="38.0" ry="38.0" fill="white" stroke="#25844D" stroke-width="2.5"/>
+<polyline points="165,715 165,740 184,752" fill="none" stroke="#25844D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="194.0,740.0 198.0,740.0" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="165.0,769.0 165.0,773.0" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="136.0,740.0 132.0,740.0" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="165.0,711.0 165.0,707.0" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="165.0" y="813.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#172F49">Record timestamp</text>
+<polyline points="220,738 324.0,738" fill="none" stroke="#25844D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="324.0,738 315.4747547794049,743.2268722893066 315.4747547794049,732.7731277106934" fill="#25844D" stroke="none" stroke-width="2"/>
+<rect x="345.0" y="707" width="28" height="28" rx="6" fill="white" stroke="#25844D" stroke-width="2.5"/>
+<polyline points="353.0,721 365.0,721" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="359.0,715 359.0,727" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="387.0" y="707" width="28" height="28" rx="6" fill="white" stroke="#25844D" stroke-width="2.5"/>
+<polyline points="395.0,721 407.0,721" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="401.0,715 401.0,727" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="345.0" y="749" width="28" height="28" rx="6" fill="white" stroke="#25844D" stroke-width="2.5"/>
+<polyline points="353.0,763 365.0,763" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="359.0,757 359.0,769" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="387.0" y="749" width="28" height="28" rx="6" fill="white" stroke="#25844D" stroke-width="2.5"/>
+<polyline points="395.0,763 407.0,763" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="379.0" y="813.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#172F49">Run selected tool</text>
+<polyline points="434.0,738 538,738" fill="none" stroke="#25844D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="538,738 529.474754779405,743.2268722893066 529.474754779405,732.7731277106934" fill="#25844D" stroke="none" stroke-width="2"/>
+<rect x="552" y="707" width="81" height="52" rx="10" fill="white" stroke="#25844D" stroke-width="2.5"/>
+<polygon points="567,758 567,774 584,758" fill="white" stroke="#25844D" stroke-width="2"/>
+<polyline points="566,722 615,722" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="566,734 615,734" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="566,746 601,746" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="593.0" y="813.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#172F49">Return result</text>
+<text x="379.0" y="872.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Admitted calls count even if the banking API later fails.</text>
+<rect x="718" y="633" width="638" height="276" rx="12" fill="#FFF3F4" stroke="#BA414A" stroke-width="1.2"/>
+<text x="740" y="668.6" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#BA414A">BLOCK · 5 CALLS ALREADY ACTIVE</text>
+<ellipse cx="819.0" cy="740.0" rx="37.0" ry="37.0" fill="white" stroke="#BA414A" stroke-width="2.5"/>
+<polyline points="802,723 838,759" fill="none" stroke="#BA414A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="838,723 802,759" fill="none" stroke="#BA414A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="819.0" y="813.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#172F49">Reject this call</text>
+<polyline points="874,738 982.0,738" fill="none" stroke="#BA414A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="982.0,738 973.474754779405,743.2268722893066 973.474754779405,732.7731277106934" fill="#BA414A" stroke="none" stroke-width="2"/>
+<rect x="1001.0" y="701" width="72" height="22" rx="5" fill="white" stroke="#BA414A" stroke-width="2.5"/>
+<ellipse cx="1012.5" cy="711.5" rx="3.5" ry="3.5" fill="#BA414A" stroke="#BA414A" stroke-width="2.5"/>
+<polyline points="1027.0,712 1060.0,712" fill="none" stroke="#BA414A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1001.0" y="729" width="72" height="22" rx="5" fill="white" stroke="#BA414A" stroke-width="2.5"/>
+<ellipse cx="1012.5" cy="739.5" rx="3.5" ry="3.5" fill="#BA414A" stroke="#BA414A" stroke-width="2.5"/>
+<polyline points="1027.0,740 1060.0,740" fill="none" stroke="#BA414A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1001.0" y="757" width="72" height="22" rx="5" fill="white" stroke="#BA414A" stroke-width="2.5"/>
+<ellipse cx="1012.5" cy="767.5" rx="3.5" ry="3.5" fill="#BA414A" stroke="#BA414A" stroke-width="2.5"/>
+<polyline points="1027.0,768 1060.0,768" fill="none" stroke="#BA414A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1037.0" y="813.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#172F49">Return MCP error</text>
+<polyline points="1092.0,738 1200,738" fill="none" stroke="#BA414A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1200,738 1191.474754779405,743.2268722893066 1191.474754779405,732.7731277106934" fill="#BA414A" stroke="none" stroke-width="2"/>
+<rect x="1214" y="707" width="81" height="52" rx="10" fill="white" stroke="#BA414A" stroke-width="2.5"/>
+<polygon points="1229,758 1229,774 1246,758" fill="white" stroke="#BA414A" stroke-width="2"/>
+<polyline points="1228,722 1277,722" fill="none" stroke="#BA414A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1228,734 1277,734" fill="none" stroke="#BA414A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1228,746 1263,746" fill="none" stroke="#BA414A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1255.0" y="813.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#172F49">Model explains</text>
+<text x="1037.0" y="872.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">No tool body runs. Rejection does not consume another slot.</text>
+<text x="65" y="938.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">The client sends either the result or the error back to the model.</text>
+<rect x="1416" y="150" width="344" height="410" rx="14" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="1416" y="150" width="7" height="410" rx="3" fill="#147F87" stroke="none" stroke-width="1.5"/>
+<text x="1440" y="188.2" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#147F87">RATE SETTINGS</text>
+<text x="1440" y="230.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">MAX_CALLS = 5</text>
+<text x="1440" y="258.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">At most 5 admitted tool calls.</text>
+<text x="1440" y="299.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">WINDOW_SECONDS = 60</text>
+<text x="1440" y="327.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Any rolling 60-second window.</text>
+<text x="1440" y="368.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">Shared in memory</text>
+<text x="1440" y="396.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Restarting the server clears the call</text>
+<text x="1440" y="421.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">history.</text>
+<rect x="1416" y="586" width="344" height="355" rx="14" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="1416" y="586" width="7" height="355" rx="3" fill="#2467B8" stroke="none" stroke-width="1.5"/>
+<text x="1440" y="624.2" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#2467B8">WHAT USES THE BUDGET?</text>
+<text x="1440" y="666.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">Counts</text>
+<text x="1440" y="694.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">All 4 tools, including Qdrant search</text>
+<text x="1440" y="719.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">and admitted calls that fail.</text>
+<text x="1440" y="760.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">Does not count</text>
+<text x="1440" y="788.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Resource reads, prompt requests,</text>
+<text x="1440" y="813.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">discovery or rejected calls.</text>
+<rect x="40" y="982" width="1340" height="91" rx="12" fill="#FFF7EC" stroke="#C76A10" stroke-width="1.2"/>
+<text x="63" y="1011.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#C76A10">TEACHING EXAMPLE</text>
+<text x="63" y="1042.8" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#172F49">Five quick calls are admitted. The sixth is blocked until an old call expires.</text>
+<text x="40" y="1139.2" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#536A80">MCP BANKING LAB  /  VERSION_RATELIMIT</text>
+<text x="1760" y="1139.2" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="end" fill="#536A80">Fictional classroom data · diagrams match the examples</text>
+</svg>

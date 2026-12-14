@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1160" viewBox="0 0 1800 1160">
+<rect width="100%" height="100%" fill="#F5F8FC"/>
+<rect x="40" y="32" width="94" height="67" rx="14" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<text x="87" y="75.0" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="white">02</text>
+<text x="156" y="66.0" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" text-anchor="start" fill="#0C2948">AGENTIC RAG WITH QDRANT</text>
+<text x="156" y="103.8" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#536A80">Keep the tools, resource and prompt. Add a policy-search tool the model can choose.</text>
+<rect x="40" y="150" width="1340" height="390" rx="16" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="40" y="150" width="1340" height="48" rx="16" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<rect x="40" y="174" width="1340" height="24" rx="0" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<text x="64" y="181.4" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="white">1   INGESTION PIPELINE  ·  build the knowledge base</text>
+<rect x="64" y="217" width="302" height="276" rx="12" fill="#F1FAF4" stroke="#25844D" stroke-width="1.2"/>
+<rect x="80" y="231" width="88" height="25" rx="7" fill="#25844D" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 1</text>
+<rect x="189.0" y="273" width="54" height="76" rx="5" fill="white" stroke="#25844D" stroke-width="2.5"/>
+<polyline points="200.0,291 232.0,291" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="200.0,302 232.0,302" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="200.0,313 232.0,313" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="179.0" y="323" width="47" height="23" rx="4" fill="#25844D" stroke="none" stroke-width="1.5"/>
+<text x="202.0" y="339.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">TXT</text>
+<text x="215.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">LOAD POLICY TEXT</text>
+<text x="215.0" y="415.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Read bank_docs.txt: short</text>
+<text x="215.0" y="440.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">fictional bank policies.</text>
+<polyline points="372,357 387,357" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="387,357 378.4747547794049,362.2268722893066 378.4747547794049,351.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="394" y="217" width="302" height="276" rx="12" fill="#F1F7FE" stroke="#2467B8" stroke-width="1.2"/>
+<rect x="410" y="231" width="88" height="25" rx="7" fill="#2467B8" stroke="none" stroke-width="1.5"/>
+<text x="454.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 2</text>
+<rect x="509.0" y="273" width="72" height="22" rx="5" fill="white" stroke="#2467B8" stroke-width="2.5"/>
+<polyline points="520.0,281 570.0,281" fill="none" stroke="#2467B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="520.0,287 555.0,287" fill="none" stroke="#2467B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="509.0" y="301" width="72" height="22" rx="5" fill="white" stroke="#2467B8" stroke-width="2.5"/>
+<polyline points="520.0,309 570.0,309" fill="none" stroke="#2467B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="520.0,315 555.0,315" fill="none" stroke="#2467B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="509.0" y="329" width="72" height="22" rx="5" fill="white" stroke="#2467B8" stroke-width="2.5"/>
+<polyline points="520.0,337 570.0,337" fill="none" stroke="#2467B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="520.0,343 555.0,343" fill="none" stroke="#2467B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="545.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">SPLIT INTO CHUNKS</text>
+<text x="545.0" y="415.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Recursive text splitter: 800</text>
+<text x="545.0" y="440.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">characters, no overlap.</text>
+<polyline points="702,357 717,357" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="717,357 708.474754779405,362.2268722893066 708.474754779405,351.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="724" y="217" width="302" height="276" rx="12" fill="#F7F3FE" stroke="#7450B6" stroke-width="1.2"/>
+<rect x="740" y="231" width="88" height="25" rx="7" fill="#7450B6" stroke="none" stroke-width="1.5"/>
+<text x="784.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 3</text>
+<rect x="841.0" y="287" width="68" height="49" rx="13" fill="white" stroke="#7450B6" stroke-width="2.5"/>
+<polyline points="875.0,287 875.0,277" fill="none" stroke="#7450B6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="875.0" cy="274.0" rx="4.0" ry="4.0" fill="#7450B6" stroke="#7450B6" stroke-width="2.5"/>
+<ellipse cx="860.5" cy="306.5" rx="4.5" ry="4.5" fill="#7450B6" stroke="#7450B6" stroke-width="2.5"/>
+<ellipse cx="889.5" cy="306.5" rx="4.5" ry="4.5" fill="#7450B6" stroke="#7450B6" stroke-width="2.5"/>
+<polyline points="860.0,322 890.0,322" fill="none" stroke="#7450B6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="834.0,304 834.0,321" fill="none" stroke="#7450B6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="916.0,304 916.0,321" fill="none" stroke="#7450B6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="875.0" y="355.2" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#7450B6">[0.2, −0.8, …]</text>
+<text x="875.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">EMBED THE CHUNKS</text>
+<text x="875.0" y="415.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">OpenAI embeddings convert</text>
+<text x="875.0" y="440.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">each chunk into a vector.</text>
+<polyline points="1032,357 1047,357" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1047,357 1038.474754779405,362.2268722893066 1038.474754779405,351.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="1054" y="217" width="302" height="276" rx="12" fill="#FFF7EC" stroke="#C76A10" stroke-width="1.2"/>
+<rect x="1070" y="231" width="88" height="25" rx="7" fill="#C76A10" stroke="none" stroke-width="1.5"/>
+<text x="1114.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 4</text>
+<rect x="1172.0" y="288" width="66" height="53" rx="0" fill="white" stroke="#C76A10" stroke-width="2.5"/>
+<ellipse cx="1205.0" cy="336.0" rx="33.0" ry="10.0" fill="white" stroke="#C76A10" stroke-width="2.5"/>
+<rect x="1174.0" y="312" width="62" height="24" rx="0" fill="white" stroke="none" stroke-width="1.5"/>
+<ellipse cx="1205.0" cy="305.0" rx="33.0" ry="10.0" fill="white" stroke="#C76A10" stroke-width="2.5"/>
+<rect x="1174.0" y="291" width="62" height="14" rx="0" fill="white" stroke="none" stroke-width="1.5"/>
+<ellipse cx="1205.0" cy="288.0" rx="33.0" ry="12.0" fill="white" stroke="#C76A10" stroke-width="2.5"/>
+<rect x="1188.0" y="316" width="6" height="6" rx="1" fill="#C76A10" stroke="none" stroke-width="1.5"/>
+<rect x="1202.0" y="316" width="6" height="6" rx="1" fill="#C76A10" stroke="none" stroke-width="1.5"/>
+<rect x="1216.0" y="316" width="6" height="6" rx="1" fill="#C76A10" stroke="none" stroke-width="1.5"/>
+<rect x="1188.0" y="329" width="6" height="6" rx="1" fill="#C76A10" stroke="none" stroke-width="1.5"/>
+<rect x="1202.0" y="329" width="6" height="6" rx="1" fill="#C76A10" stroke="none" stroke-width="1.5"/>
+<rect x="1216.0" y="329" width="6" height="6" rx="1" fill="#C76A10" stroke="none" stroke-width="1.5"/>
+<text x="1205.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">STORE IN QDRANT</text>
+<text x="1205.0" y="415.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Save vectors, source metadata</text>
+<text x="1205.0" y="440.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">and text in bank_policies.</text>
+<text x="65" y="522.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">ingestion.py rebuilds the demo collection. Run it before starting the RAG server.</text>
+<rect x="40" y="566" width="1340" height="390" rx="16" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="40" y="566" width="1340" height="48" rx="16" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<rect x="40" y="590" width="1340" height="24" rx="0" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<text x="64" y="597.4" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="white">2   QUERY PIPELINE  ·  retrieve only when the model selects search</text>
+<rect x="64" y="633" width="302" height="276" rx="12" fill="#F7F3FE" stroke="#7450B6" stroke-width="1.2"/>
+<rect x="80" y="647" width="88" height="25" rx="7" fill="#7450B6" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="664.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 1</text>
+<rect x="181.0" y="703" width="68" height="49" rx="13" fill="white" stroke="#7450B6" stroke-width="2.5"/>
+<polyline points="215.0,703 215.0,693" fill="none" stroke="#7450B6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="215.0" cy="690.0" rx="4.0" ry="4.0" fill="#7450B6" stroke="#7450B6" stroke-width="2.5"/>
+<ellipse cx="200.5" cy="722.5" rx="4.5" ry="4.5" fill="#7450B6" stroke="#7450B6" stroke-width="2.5"/>
+<ellipse cx="229.5" cy="722.5" rx="4.5" ry="4.5" fill="#7450B6" stroke="#7450B6" stroke-width="2.5"/>
+<polyline points="200.0,738 230.0,738" fill="none" stroke="#7450B6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="174.0,720 174.0,737" fill="none" stroke="#7450B6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="256.0,720 256.0,737" fill="none" stroke="#7450B6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="215.0" y="797.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">CHOOSE SEARCH</text>
+<text x="215.0" y="831.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Model selects</text>
+<text x="215.0" y="856.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">search_bank_docs. Client calls</text>
+<text x="215.0" y="881.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">the MCP tool.</text>
+<polyline points="372,773 387,773" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="387,773 378.4747547794049,778.2268722893066 378.4747547794049,767.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="394" y="633" width="302" height="276" rx="12" fill="#F1F7FE" stroke="#2467B8" stroke-width="1.2"/>
+<rect x="410" y="647" width="88" height="25" rx="7" fill="#2467B8" stroke="none" stroke-width="1.5"/>
+<text x="454.0" y="664.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 2</text>
+<ellipse cx="534.0" cy="716.0" rx="26.0" ry="26.0" fill="white" stroke="#2467B8" stroke-width="2.5"/>
+<polyline points="554.0,737 582.0,765" fill="none" stroke="#2467B8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="522.0,706 546.0,706" fill="none" stroke="#2467B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="522.0,717 541.0,717" fill="none" stroke="#2467B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="545.0" y="797.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">EMBED &amp; SEARCH</text>
+<text x="545.0" y="831.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Embed the query with the same</text>
+<text x="545.0" y="856.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">model; search Qdrant.</text>
+<polyline points="702,773 717,773" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="717,773 708.474754779405,778.2268722893066 708.474754779405,767.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="724" y="633" width="302" height="276" rx="12" fill="#FFF7EC" stroke="#C76A10" stroke-width="1.2"/>
+<rect x="740" y="647" width="88" height="25" rx="7" fill="#C76A10" stroke="none" stroke-width="1.5"/>
+<text x="784.0" y="664.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 3</text>
+<rect x="839.0" y="689" width="72" height="22" rx="5" fill="white" stroke="#C76A10" stroke-width="2.5"/>
+<polyline points="850.0,697 900.0,697" fill="none" stroke="#C76A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="850.0,703 885.0,703" fill="none" stroke="#C76A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="839.0" y="717" width="72" height="22" rx="5" fill="white" stroke="#C76A10" stroke-width="2.5"/>
+<polyline points="850.0,725 900.0,725" fill="none" stroke="#C76A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="850.0,731 885.0,731" fill="none" stroke="#C76A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="839.0" y="745" width="72" height="22" rx="5" fill="white" stroke="#C76A10" stroke-width="2.5"/>
+<polyline points="850.0,753 900.0,753" fill="none" stroke="#C76A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="850.0,759 885.0,759" fill="none" stroke="#C76A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="875.0" y="797.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">RETURN TOP 2</text>
+<text x="875.0" y="831.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Return matching text and the</text>
+<text x="875.0" y="856.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">source filename to the client.</text>
+<polyline points="1032,773 1047,773" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1047,773 1038.474754779405,778.2268722893066 1038.474754779405,767.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="1054" y="633" width="302" height="276" rx="12" fill="#F1FAF4" stroke="#25844D" stroke-width="1.2"/>
+<rect x="1070" y="647" width="88" height="25" rx="7" fill="#25844D" stroke="none" stroke-width="1.5"/>
+<text x="1114.0" y="664.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 4</text>
+<rect x="1164.0" y="695" width="81" height="52" rx="10" fill="white" stroke="#25844D" stroke-width="2.5"/>
+<polygon points="1179.0,746 1179.0,762 1196.0,746" fill="white" stroke="#25844D" stroke-width="2"/>
+<polyline points="1178.0,710 1227.0,710" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1178.0,722 1227.0,722" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1178.0,734 1213.0,734" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1205.0" y="797.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">ANSWER WITH SOURCE</text>
+<text x="1205.0" y="831.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Client gives results to the model</text>
+<text x="1205.0" y="856.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">for a grounded answer.</text>
+<text x="65" y="938.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">The model can also choose a live banking tool, then combine both results.</text>
+<rect x="1416" y="150" width="344" height="460" rx="14" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="1416" y="150" width="7" height="460" rx="3" fill="#C76A10" stroke="none" stroke-width="1.5"/>
+<text x="1440" y="188.2" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#C76A10">RAG SETTINGS</text>
+<text x="1440" y="230.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">Embedding model</text>
+<text x="1440" y="258.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">text-embedding-3-small</text>
+<text x="1440" y="299.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">Vector database</text>
+<text x="1440" y="327.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Qdrant · localhost:6333</text>
+<text x="1440" y="368.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">Collection</text>
+<text x="1440" y="396.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">bank_policies</text>
+<text x="1440" y="437.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">Chunks / retrieval</text>
+<text x="1440" y="465.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">800 characters · overlap 0</text>
+<text x="1440" y="490.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Top 2 matches</text>
+<rect x="1416" y="636" width="344" height="305" rx="14" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="1416" y="636" width="7" height="305" rx="3" fill="#7450B6" stroke="none" stroke-width="1.5"/>
+<text x="1440" y="674.2" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#7450B6">WHY IS IT AGENTIC?</text>
+<text x="1440" y="716.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">The model chooses</text>
+<text x="1440" y="744.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Whether to search, what to search</text>
+<text x="1440" y="769.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">for, and which tool to use next.</text>
+<text x="1440" y="810.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">The client executes</text>
+<text x="1440" y="838.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Retrieved text returns to the model</text>
+<text x="1440" y="863.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">before it answers.</text>
+<rect x="40" y="982" width="1340" height="91" rx="12" fill="#F1FAF4" stroke="#25844D" stroke-width="1.2"/>
+<text x="63" y="1011.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#25844D">ACCOUNT 1002 · COMBINE POLICY + LIVE DATA</text>
+<text x="63" y="1042.8" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#172F49">Minimum INR 50,000 + balance INR 48,000 → top-up needed: INR 2,000.</text>
+<text x="40" y="1139.2" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#536A80">MCP BANKING LAB  /  VERSION_RAG</text>
+<text x="1760" y="1139.2" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="end" fill="#536A80">Fictional classroom data · diagrams match the examples</text>
+</svg>

@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1160" viewBox="0 0 1800 1160">
+<rect width="100%" height="100%" fill="#F5F8FC"/>
+<rect x="40" y="32" width="94" height="67" rx="14" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<text x="87" y="75.0" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="white">04</text>
+<text x="156" y="66.0" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" text-anchor="start" fill="#0C2948">HUMAN IN THE LOOP: APPROVE CARD BLOCKING</text>
+<text x="156" y="103.8" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#536A80">Keep RAG and rate limiting. Pause in the client before a card-blocking tool call.</text>
+<rect x="40" y="150" width="1340" height="390" rx="16" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="40" y="150" width="1340" height="48" rx="16" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<rect x="40" y="174" width="1340" height="24" rx="0" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<text x="64" y="181.4" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="white">1   PROPOSE &amp; REVIEW  ·  the model cannot give its own approval</text>
+<rect x="64" y="217" width="302" height="276" rx="12" fill="#EFF9F9" stroke="#147F87" stroke-width="1.2"/>
+<rect x="80" y="231" width="88" height="25" rx="7" fill="#147F87" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 1</text>
+<ellipse cx="210.0" cy="288.0" rx="16.0" ry="16.0" fill="white" stroke="#147F87" stroke-width="2.5"/>
+<rect x="180.0" y="312" width="62" height="37" rx="15" fill="#147F87" stroke="none" stroke-width="1.5"/>
+<ellipse cx="246.0" cy="284.0" rx="14.0" ry="14.0" fill="white" stroke="#147F87" stroke-width="2"/>
+<text x="246.0" y="291.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#147F87">?</text>
+<text x="215.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">USER REQUESTS ACTION</text>
+<text x="215.0" y="415.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">“Block card_1001 because it was</text>
+<text x="215.0" y="440.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">stolen.”</text>
+<polyline points="372,357 387,357" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="387,357 378.4747547794049,362.2268722893066 378.4747547794049,351.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="394" y="217" width="302" height="276" rx="12" fill="#F7F3FE" stroke="#7450B6" stroke-width="1.2"/>
+<rect x="410" y="231" width="88" height="25" rx="7" fill="#7450B6" stroke="none" stroke-width="1.5"/>
+<text x="454.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 2</text>
+<rect x="511.0" y="287" width="68" height="49" rx="13" fill="white" stroke="#7450B6" stroke-width="2.5"/>
+<polyline points="545.0,287 545.0,277" fill="none" stroke="#7450B6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="545.0" cy="274.0" rx="4.0" ry="4.0" fill="#7450B6" stroke="#7450B6" stroke-width="2.5"/>
+<ellipse cx="530.5" cy="306.5" rx="4.5" ry="4.5" fill="#7450B6" stroke="#7450B6" stroke-width="2.5"/>
+<ellipse cx="559.5" cy="306.5" rx="4.5" ry="4.5" fill="#7450B6" stroke="#7450B6" stroke-width="2.5"/>
+<polyline points="530.0,322 560.0,322" fill="none" stroke="#7450B6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="504.0,304 504.0,321" fill="none" stroke="#7450B6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="586.0,304 586.0,321" fill="none" stroke="#7450B6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="545.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">MODEL SELECTS TOOL</text>
+<text x="545.0" y="415.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Choose block_card with the card</text>
+<text x="545.0" y="440.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">ID and reason.</text>
+<polyline points="702,357 717,357" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="717,357 708.474754779405,362.2268722893066 708.474754779405,351.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="724" y="217" width="302" height="276" rx="12" fill="#F1F7FE" stroke="#2467B8" stroke-width="1.2"/>
+<rect x="740" y="231" width="88" height="25" rx="7" fill="#2467B8" stroke="none" stroke-width="1.5"/>
+<text x="784.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 3</text>
+<rect x="833.0" y="284" width="84" height="55" rx="8" fill="white" stroke="#2467B8" stroke-width="2.5"/>
+<rect x="836.0" y="296" width="78" height="12" rx="0" fill="#2467B8" stroke="none" stroke-width="1.5"/>
+<rect x="845.0" y="318" width="16" height="10" rx="2" fill="white" stroke="#2467B8" stroke-width="2.5"/>
+<polyline points="874.0,326 903.0,326" fill="none" stroke="#2467B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="875.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">CLIENT SHOWS DETAILS</text>
+<text x="875.0" y="415.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Card: card_1001</text>
+<text x="875.0" y="440.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Reason: stolen</text>
+<text x="875.0" y="465.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Approve this action? [y/N]</text>
+<polyline points="1032,357 1047,357" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1047,357 1038.474754779405,362.2268722893066 1038.474754779405,351.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="1054" y="217" width="302" height="276" rx="12" fill="#FFF7EC" stroke="#C76A10" stroke-width="1.2"/>
+<rect x="1070" y="231" width="88" height="25" rx="7" fill="#C76A10" stroke="none" stroke-width="1.5"/>
+<text x="1114.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 4</text>
+<polygon points="1205.0,270 1246.0,312 1205.0,354 1164.0,312" fill="white" stroke="#C76A10" stroke-width="2"/>
+<text x="1205.0" y="325.0" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" text-anchor="middle" fill="#C76A10">?</text>
+<text x="1205.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">HUMAN DECIDES</text>
+<text x="1205.0" y="415.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Type y to approve. Enter or any</text>
+<text x="1205.0" y="440.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">other reply declines.</text>
+<text x="65" y="522.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">This classroom example uses the person at the terminal as the approver.</text>
+<rect x="40" y="566" width="1340" height="390" rx="16" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="40" y="566" width="1340" height="48" rx="16" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<rect x="40" y="590" width="1340" height="24" rx="0" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<text x="64" y="597.4" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="white">2   APPROVE OR DECLINE  ·  permission to attempt is not proof of success</text>
+<rect x="64" y="633" width="630" height="276" rx="12" fill="#F1FAF4" stroke="#25844D" stroke-width="1.2"/>
+<text x="86" y="668.6" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#25844D">APPROVE · TYPE y</text>
+<ellipse cx="165.0" cy="740.0" rx="37.0" ry="37.0" fill="white" stroke="#25844D" stroke-width="2.5"/>
+<polyline points="144,739 159,755 187,726" fill="none" stroke="#25844D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="165.0" y="813.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#172F49">Call MCP tool</text>
+<polyline points="220,738 324.0,738" fill="none" stroke="#25844D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="324.0,738 315.4747547794049,743.2268722893066 315.4747547794049,732.7731277106934" fill="#25844D" stroke="none" stroke-width="2"/>
+<rect x="345.0" y="707" width="68" height="69" rx="8" fill="white" stroke="#25844D" stroke-width="2.5"/>
+<polyline points="358.0,717 358.0,765" fill="none" stroke="#25844D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="378.0,717 378.0,765" fill="none" stroke="#25844D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="398.0,717 398.0,765" fill="none" stroke="#25844D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="347.0,740 411.0,740" fill="none" stroke="#25844D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="379.0" y="813.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#172F49">Server rate check</text>
+<polyline points="434.0,738 538,738" fill="none" stroke="#25844D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="538,738 529.474754779405,743.2268722893066 529.474754779405,732.7731277106934" fill="#25844D" stroke="none" stroke-width="2"/>
+<rect x="551" y="712" width="84" height="55" rx="8" fill="white" stroke="#25844D" stroke-width="2.5"/>
+<rect x="554" y="724" width="78" height="12" rx="0" fill="#25844D" stroke="none" stroke-width="1.5"/>
+<rect x="563" y="746" width="16" height="10" rx="2" fill="white" stroke="#25844D" stroke-width="2.5"/>
+<polyline points="592,754 621,754" fill="none" stroke="#25844D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="593.0" y="813.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#172F49">Block or error</text>
+<text x="379.0" y="872.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">The model receives the actual tool result or error.</text>
+<rect x="718" y="633" width="638" height="276" rx="12" fill="#FFF3F4" stroke="#BA414A" stroke-width="1.2"/>
+<text x="740" y="668.6" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#BA414A">DECLINE · DEFAULT</text>
+<ellipse cx="819.0" cy="740.0" rx="37.0" ry="37.0" fill="white" stroke="#BA414A" stroke-width="2.5"/>
+<polyline points="802,723 838,759" fill="none" stroke="#BA414A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="838,723 802,759" fill="none" stroke="#BA414A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="819.0" y="813.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#172F49">Skip tool call</text>
+<polyline points="874,738 982.0,738" fill="none" stroke="#BA414A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="982.0,738 973.474754779405,743.2268722893066 973.474754779405,732.7731277106934" fill="#BA414A" stroke="none" stroke-width="2"/>
+<rect x="1000.0" y="704" width="74" height="53" rx="5" fill="white" stroke="#BA414A" stroke-width="2.5"/>
+<polyline points="1037.0,757 1037.0,770 1018.0,770 1057.0,770" fill="none" stroke="#BA414A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1016.0,723 1009.0,730 1016.0,737" fill="none" stroke="#BA414A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1057.0,723 1064.0,730 1057.0,737" fill="none" stroke="#BA414A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1044.0,720 1034.0,741" fill="none" stroke="#BA414A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1037.0" y="813.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#172F49">Send cancellation</text>
+<polyline points="1092.0,738 1200,738" fill="none" stroke="#BA414A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1200,738 1191.474754779405,743.2268722893066 1191.474754779405,732.7731277106934" fill="#BA414A" stroke="none" stroke-width="2"/>
+<rect x="1214" y="707" width="81" height="52" rx="10" fill="white" stroke="#BA414A" stroke-width="2.5"/>
+<polygon points="1229,758 1229,774 1246,758" fill="white" stroke="#BA414A" stroke-width="2"/>
+<polyline points="1228,722 1277,722" fill="none" stroke="#BA414A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1228,734 1277,734" fill="none" stroke="#BA414A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1228,746 1263,746" fill="none" stroke="#BA414A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1255.0" y="813.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#172F49">Model reports it</text>
+<text x="1037.0" y="872.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">No card block and no rate-limit slot consumed.</text>
+<text x="65" y="938.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Approval covers the displayed card and reason. A declined action must not be retried by the model.</text>
+<rect x="1416" y="150" width="344" height="350" rx="14" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="1416" y="150" width="7" height="350" rx="3" fill="#C76A10" stroke="none" stroke-width="1.5"/>
+<text x="1440" y="188.2" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#C76A10">WHICH TOOLS PAUSE?</text>
+<text x="1440" y="230.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">Human approval</text>
+<text x="1440" y="258.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">block_card only.</text>
+<text x="1440" y="299.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">Run automatically</text>
+<text x="1440" y="327.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">get_balance</text>
+<text x="1440" y="352.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">get_transactions</text>
+<text x="1440" y="377.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">search_bank_docs</text>
+<rect x="1416" y="526" width="344" height="415" rx="14" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="1416" y="526" width="7" height="415" rx="3" fill="#7450B6" stroke="none" stroke-width="1.5"/>
+<text x="1440" y="564.2" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#7450B6">DEMO VS PRODUCTION</text>
+<text x="1440" y="606.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">This terminal demo</text>
+<text x="1440" y="634.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Client-side prompt. No separate</text>
+<text x="1440" y="659.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">admin account or saved pending</text>
+<text x="1440" y="684.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">request.</text>
+<text x="1440" y="725.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">Production needs</text>
+<text x="1440" y="753.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Server-enforced approval and</text>
+<text x="1440" y="778.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">durable state for delayed decisions.</text>
+<rect x="40" y="982" width="1340" height="91" rx="12" fill="#F1FAF4" stroke="#25844D" stroke-width="1.2"/>
+<text x="63" y="1011.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#25844D">THE TEACHING POINT</text>
+<text x="63" y="1042.8" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#172F49">The model proposes the action. A human authorizes the attempt. The tool reports the outcome.</text>
+<text x="40" y="1139.2" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#536A80">MCP BANKING LAB  /  VERSION_HIL</text>
+<text x="1760" y="1139.2" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="end" fill="#536A80">Fictional classroom data · diagrams match the examples</text>
+</svg>

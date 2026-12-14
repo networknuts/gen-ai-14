@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1160" viewBox="0 0 1800 1160">
+<rect width="100%" height="100%" fill="#F5F8FC"/>
+<rect x="40" y="32" width="94" height="67" rx="14" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<text x="87" y="75.0" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="white">01</text>
+<text x="156" y="66.0" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" text-anchor="start" fill="#0C2948">MCP: TOOLS + RESOURCE + PROMPT</text>
+<text x="156" y="103.8" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#536A80">The client prepares context. The model chooses an action. MCP runs the tool.</text>
+<rect x="40" y="150" width="1340" height="390" rx="16" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="40" y="150" width="1340" height="48" rx="16" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<rect x="40" y="174" width="1340" height="24" rx="0" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<text x="64" y="181.4" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="white">1   PREPARE THE REQUEST  ·  client.py</text>
+<rect x="64" y="217" width="302" height="276" rx="12" fill="#EFF9F9" stroke="#147F87" stroke-width="1.2"/>
+<rect x="80" y="231" width="88" height="25" rx="7" fill="#147F87" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 1</text>
+<ellipse cx="210.0" cy="288.0" rx="16.0" ry="16.0" fill="white" stroke="#147F87" stroke-width="2.5"/>
+<rect x="180.0" y="312" width="62" height="37" rx="15" fill="#147F87" stroke="none" stroke-width="1.5"/>
+<ellipse cx="246.0" cy="284.0" rx="14.0" ry="14.0" fill="white" stroke="#147F87" stroke-width="2"/>
+<text x="246.0" y="291.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#147F87">?</text>
+<text x="215.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">USER ASKS</text>
+<text x="215.0" y="415.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">“What is the balance of account</text>
+<text x="215.0" y="440.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">1001?”</text>
+<polyline points="372,357 387,357" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="387,357 378.4747547794049,362.2268722893066 378.4747547794049,351.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="394" y="217" width="302" height="276" rx="12" fill="#F1F7FE" stroke="#2467B8" stroke-width="1.2"/>
+<rect x="410" y="231" width="88" height="25" rx="7" fill="#2467B8" stroke="none" stroke-width="1.5"/>
+<text x="454.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 2</text>
+<rect x="511.0" y="279" width="28" height="28" rx="6" fill="white" stroke="#2467B8" stroke-width="2.5"/>
+<polyline points="519.0,293 531.0,293" fill="none" stroke="#2467B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="525.0,287 525.0,299" fill="none" stroke="#2467B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="553.0" y="279" width="28" height="28" rx="6" fill="white" stroke="#2467B8" stroke-width="2.5"/>
+<polyline points="561.0,293 573.0,293" fill="none" stroke="#2467B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="567.0,287 567.0,299" fill="none" stroke="#2467B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="511.0" y="321" width="28" height="28" rx="6" fill="white" stroke="#2467B8" stroke-width="2.5"/>
+<polyline points="519.0,335 531.0,335" fill="none" stroke="#2467B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="525.0,329 525.0,341" fill="none" stroke="#2467B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="553.0" y="321" width="28" height="28" rx="6" fill="white" stroke="#2467B8" stroke-width="2.5"/>
+<polyline points="561.0,335 573.0,335" fill="none" stroke="#2467B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="545.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">DISCOVER TOOLS</text>
+<text x="545.0" y="415.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Client asks the MCP server</text>
+<text x="545.0" y="440.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">which tools it offers.</text>
+<polyline points="702,357 717,357" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="717,357 708.474754779405,362.2268722893066 708.474754779405,351.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="724" y="217" width="302" height="276" rx="12" fill="#F1FAF4" stroke="#25844D" stroke-width="1.2"/>
+<rect x="740" y="231" width="88" height="25" rx="7" fill="#25844D" stroke="none" stroke-width="1.5"/>
+<text x="784.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 3</text>
+<rect x="849.0" y="273" width="54" height="76" rx="5" fill="white" stroke="#25844D" stroke-width="2.5"/>
+<polyline points="876.0,282 876.0,340" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="857.0,295 869.0,295" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="883.0,295 895.0,295" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="857.0,307 869.0,307" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="883.0,307 895.0,307" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="857.0,319 869.0,319" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="883.0,319 895.0,319" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="875.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">READ THE RESOURCE</text>
+<text x="875.0" y="415.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">banking://guide provides basic</text>
+<text x="875.0" y="440.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">bank information.</text>
+<polyline points="1032,357 1047,357" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1047,357 1038.474754779405,362.2268722893066 1038.474754779405,351.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="1054" y="217" width="302" height="276" rx="12" fill="#F7F3FE" stroke="#7450B6" stroke-width="1.2"/>
+<rect x="1070" y="231" width="88" height="25" rx="7" fill="#7450B6" stroke="none" stroke-width="1.5"/>
+<text x="1114.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 4</text>
+<rect x="1179.0" y="273" width="54" height="76" rx="5" fill="white" stroke="#7450B6" stroke-width="2.5"/>
+<polyline points="1190.0,291 1222.0,291" fill="none" stroke="#7450B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1190.0,302 1222.0,302" fill="none" stroke="#7450B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1190.0,313 1222.0,313" fill="none" stroke="#7450B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1190.0,330 1199.0,339 1220.0,321" fill="none" stroke="#7450B6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1205.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">GET THE PROMPT</text>
+<text x="1205.0" y="415.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">banking_assistant provides</text>
+<text x="1205.0" y="440.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">reusable instructions.</text>
+<text x="65" y="522.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">The client supplies the guide, prompt and tool definitions to the model.</text>
+<rect x="40" y="566" width="1340" height="390" rx="16" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="40" y="566" width="1340" height="48" rx="16" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<rect x="40" y="590" width="1340" height="24" rx="0" fill="#0C2948" stroke="none" stroke-width="1.5"/>
+<text x="64" y="597.4" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="white">2   CHOOSE, EXECUTE &amp; ANSWER</text>
+<rect x="64" y="633" width="302" height="276" rx="12" fill="#F7F3FE" stroke="#7450B6" stroke-width="1.2"/>
+<rect x="80" y="647" width="88" height="25" rx="7" fill="#7450B6" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="664.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 1</text>
+<rect x="181.0" y="703" width="68" height="49" rx="13" fill="white" stroke="#7450B6" stroke-width="2.5"/>
+<polyline points="215.0,703 215.0,693" fill="none" stroke="#7450B6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="215.0" cy="690.0" rx="4.0" ry="4.0" fill="#7450B6" stroke="#7450B6" stroke-width="2.5"/>
+<ellipse cx="200.5" cy="722.5" rx="4.5" ry="4.5" fill="#7450B6" stroke="#7450B6" stroke-width="2.5"/>
+<ellipse cx="229.5" cy="722.5" rx="4.5" ry="4.5" fill="#7450B6" stroke="#7450B6" stroke-width="2.5"/>
+<polyline points="200.0,738 230.0,738" fill="none" stroke="#7450B6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="174.0,720 174.0,737" fill="none" stroke="#7450B6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="256.0,720 256.0,737" fill="none" stroke="#7450B6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="215.0" y="797.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">MODEL CHOOSES</text>
+<text x="215.0" y="831.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">The model selects get_balance</text>
+<text x="215.0" y="856.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">for account 1001.</text>
+<polyline points="372,773 387,773" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="387,773 378.4747547794049,778.2268722893066 378.4747547794049,767.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="394" y="633" width="302" height="276" rx="12" fill="#F1F7FE" stroke="#2467B8" stroke-width="1.2"/>
+<rect x="410" y="647" width="88" height="25" rx="7" fill="#2467B8" stroke="none" stroke-width="1.5"/>
+<text x="454.0" y="664.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 2</text>
+<rect x="508.0" y="692" width="74" height="53" rx="5" fill="white" stroke="#2467B8" stroke-width="2.5"/>
+<polyline points="545.0,745 545.0,758 526.0,758 565.0,758" fill="none" stroke="#2467B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="524.0,711 517.0,718 524.0,725" fill="none" stroke="#2467B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="565.0,711 572.0,718 565.0,725" fill="none" stroke="#2467B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="552.0,708 542.0,729" fill="none" stroke="#2467B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="545.0" y="797.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">CLIENT CALLS MCP</text>
+<text x="545.0" y="831.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Client sends the tool name and</text>
+<text x="545.0" y="856.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">arguments to the server.</text>
+<polyline points="702,773 717,773" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="717,773 708.474754779405,778.2268722893066 708.474754779405,767.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="724" y="633" width="302" height="276" rx="12" fill="#FFF7EC" stroke="#C76A10" stroke-width="1.2"/>
+<rect x="740" y="647" width="88" height="25" rx="7" fill="#C76A10" stroke="none" stroke-width="1.5"/>
+<text x="784.0" y="664.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 3</text>
+<polygon points="837.0,708 875.0,688 913.0,708" fill="white" stroke="#C76A10" stroke-width="2"/>
+<rect x="848.0" y="716" width="9" height="36" rx="1" fill="white" stroke="#C76A10" stroke-width="2.5"/>
+<rect x="871.0" y="716" width="9" height="36" rx="1" fill="white" stroke="#C76A10" stroke-width="2.5"/>
+<rect x="894.0" y="716" width="9" height="36" rx="1" fill="white" stroke="#C76A10" stroke-width="2.5"/>
+<rect x="839.0" y="758" width="73" height="9" rx="1" fill="white" stroke="#C76A10" stroke-width="2.5"/>
+<text x="875.0" y="797.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">BANK RETURNS DATA</text>
+<text x="875.0" y="831.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">FastAPI queries PostgreSQL and</text>
+<text x="875.0" y="856.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">returns the live balance.</text>
+<polyline points="1032,773 1047,773" fill="none" stroke="#536A80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1047,773 1038.474754779405,778.2268722893066 1038.474754779405,767.7731277106934" fill="#536A80" stroke="none" stroke-width="2"/>
+<rect x="1054" y="633" width="302" height="276" rx="12" fill="#F1FAF4" stroke="#25844D" stroke-width="1.2"/>
+<rect x="1070" y="647" width="88" height="25" rx="7" fill="#25844D" stroke="none" stroke-width="1.5"/>
+<text x="1114.0" y="664.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">STEP 4</text>
+<rect x="1164.0" y="695" width="81" height="52" rx="10" fill="white" stroke="#25844D" stroke-width="2.5"/>
+<polygon points="1179.0,746 1179.0,762 1196.0,746" fill="white" stroke="#25844D" stroke-width="2"/>
+<polyline points="1178.0,710 1227.0,710" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1178.0,722 1227.0,722" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1178.0,734 1213.0,734" fill="none" stroke="#25844D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1205.0" y="797.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172F49">MODEL ANSWERS</text>
+<text x="1205.0" y="831.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">Client returns the tool result to</text>
+<text x="1205.0" y="856.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#172F49">the model, which answers.</text>
+<text x="65" y="938.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">If another tool is needed, the client repeats the tool → result → model loop.</text>
+<rect x="1416" y="150" width="344" height="410" rx="14" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="1416" y="150" width="7" height="410" rx="3" fill="#2467B8" stroke="none" stroke-width="1.5"/>
+<text x="1440" y="188.2" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#2467B8">THREE MCP BUILDING BLOCKS</text>
+<text x="1440" y="230.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">TOOL · an action</text>
+<text x="1440" y="258.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Model chooses it; the client calls it.</text>
+<text x="1440" y="299.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">RESOURCE · information</text>
+<text x="1440" y="327.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Client reads it and adds it to context.</text>
+<text x="1440" y="368.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">PROMPT · instructions</text>
+<text x="1440" y="396.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Client requests a reusable template.</text>
+<rect x="1416" y="586" width="344" height="355" rx="14" fill="white" stroke="#D9E3ED" stroke-width="1.5"/>
+<rect x="1416" y="586" width="7" height="355" rx="3" fill="#C76A10" stroke="none" stroke-width="1.5"/>
+<text x="1440" y="624.2" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#C76A10">TOOLS IN THIS EXAMPLE</text>
+<text x="1440" y="666.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">get_balance</text>
+<text x="1440" y="694.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Read a live account balance.</text>
+<text x="1440" y="735.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">get_transactions</text>
+<text x="1440" y="763.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Read recent transactions.</text>
+<text x="1440" y="804.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#172F49">block_card</text>
+<text x="1440" y="832.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#536A80">Block a card on request.</text>
+<rect x="40" y="982" width="1340" height="91" rx="12" fill="#F1FAF4" stroke="#25844D" stroke-width="1.2"/>
+<text x="63" y="1011.4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#25844D">EXAMPLE OUTPUT</text>
+<text x="63" y="1042.8" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#172F49">Account 1001 has a balance of INR 25,000.</text>
+<text x="40" y="1139.2" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#536A80">MCP BANKING LAB  /  VERSION_MCP_FULL</text>
+<text x="1760" y="1139.2" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="end" fill="#536A80">Fictional classroom data · diagrams match the examples</text>
+</svg>
